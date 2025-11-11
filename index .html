@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق قسم التاريخ - المرحلة الثالثة</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#FFD700"> 
+    </head>
+<body>
+    <header>
+        <h1>📚 قسم التاريخ - المرحلة الثالثة</h1>
+        <p>كلية التربية الأساسية</p>
+    </header>
+
+    <main>
+        <section id="announcements">
+            <h2>📢 التنبيهات والإعلانات</h2>
+            <div id="announcements-list">
+                </div>
+        </section>
+        
+        <hr>
+
+        <section id="schedule">
+            <h2>🗓️ جدول المحاضرات الأسبوعي</h2>
+            <table id="schedule-table">
+                <thead>
+                    <tr>
+                        <th>اليوم</th>
+                        <th>الوقت</th>
+                        <th>المادة</th>
+                        <th>الأستاذ/ة</th>
+                        <th>القاعة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </section>
+        
+        <hr>
+
+        <section id="students">
+            <h2>👤 أسماء الطلبة</h2>
+            <ul id="students-list">
+                </ul>
+        </section>
+        
+        <hr>
+
+        <section id="lectures">
+            <h2>📝 الملخصات والمحاضرات</h2>
+            <ul id="lectures-list">
+                </ul>
+        </section>
+
+        <hr>
+
+        <section id="notification-sender">
+            <h2>➕ أداة إضافة تنبيه جديد (للمُدير)</h2>
+            <div id="announcement-form">
+                <label for="announcement-date" style="display: block; margin-bottom: 5px;">تاريخ التنبيه (YYYY-MM-DD):</label>
+                <input type="date" id="announcement-date" required style="width: 100%; padding: 8px; margin-bottom: 10px; box-sizing: border-box; border: 1px solid #ccc;"><br>
+                
+                <label for="announcement-text" style="display: block; margin-bottom: 5px;">نص التنبيه:</label>
+                <textarea id="announcement-text" rows="3" required style="width: 100%; padding: 8px; margin-bottom: 15px; box-sizing: border-box; border: 1px solid #ccc;"></textarea><br>
+                
+                <button onclick="generateAnnouncementCode()" style="background-color: #FFD700; color: #333; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-weight: bold;">توليد كود التنبيه</button>
+                
+                <div id="output-code-container" style="margin-top: 20px; border: 1px dashed #FFD700; padding: 15px; background: #fffaf0; display: none; border-radius: 4px;">
+                    <p style="font-weight: bold; color: #B8860B;">الكود الجاهز لملف script.js:</p>
+                    <code id="generated-code" style="display: block; white-space: pre-wrap; font-family: monospace; background: #eee; padding: 10px; border-radius: 3px; font-size: 14px;"></code>
+                    <button onclick="copyCode()" style="margin-top: 10px; background-color: #B8860B; color: white; border: none; padding: 8px 15px; cursor: pointer; border-radius: 4px;">نسخ الكود</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 تطبيق طلاب قسم التاريخ. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

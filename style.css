@@ -1,0 +1,96 @@
+/* تحديد الخط الرئيسي واتجاه النص */
+body {
+    font-family: 'Cairo', sans-serif;
+    direction: rtl; 
+    background-color: #f8f8f8; /* رمادي فاتح جداً */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* الترويسة الرئيسية */
+header {
+    background-color: #FFD700; /* اللون الذهبي الرئيسي */
+    color: #333; /* لون النص أسود ليتناسب مع الخلفية الذهبية */
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0 0 5px 0;
+    color: #8B4513; /* لون بني داكن كظل للذهب */
+}
+
+/* المحتوى الرئيسي */
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+/* العناوين الفرعية */
+h2 {
+    color: #B8860B; /* لون ذهبي داكن قليلاً للعناوين */
+    border-bottom: 2px solid #FFD700; /* خط ذهبي تحت العناوين */
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+/* تنسيق جدول المحاضرات الأسبوعي */
+#schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#schedule-table th, #schedule-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: right;
+}
+
+#schedule-table th {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+/* تنسيق قائمة المحاضرات والإعلانات وأسماء الطلبة */
+#lectures-list, #announcements-list, #students-list {
+    list-style: none;
+    padding: 0;
+}
+
+#lectures-list li, .announcement-item {
+    background-color: #f9f9f9;
+    border-right: 5px solid #FFD700; /* شريط جانبي ذهبي */
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.lecture-link, .announcement-date {
+    font-weight: bold;
+    color: #8B4513; /* لون بني داكن للروابط ليتناسق مع الذهبي */
+    text-decoration: none;
+}
+
+/* شريط أفقي للفصل بين الأقسام */
+hr {
+    border: 0;
+    border-top: 1px dashed #ccc;
+    margin: 40px 0;
+}
+
+/* التذييل */
+footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #333;
+    color: white;
+}
